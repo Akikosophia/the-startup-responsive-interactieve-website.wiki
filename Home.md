@@ -8,5 +8,5 @@ Welcome to the the-startup-responsive-interactieve-website wiki!
 
 [4. Testen](https://github.com/Akikosophia/the-startup-responsive-interactieve-website/wiki/4.-Testen)
 
+[5. Integreren](https://github.com/Akikosophia/the-startup-responsive-interactieve-website/wiki/5.-Integreren)
 
-5. Integreren
