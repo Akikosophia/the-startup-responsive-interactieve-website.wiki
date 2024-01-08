@@ -6,6 +6,7 @@ Welcome to the the-startup-responsive-interactieve-website wiki!
 
 [3. Bouwen](https://github.com/Akikosophia/the-startup-responsive-interactieve-website/wiki/3.-Bouwen)
 
-4. Testen
+[4. Testen](https://github.com/Akikosophia/the-startup-responsive-interactieve-website/wiki/4.-Testen)
+
 
 5. Integreren
