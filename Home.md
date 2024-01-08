@@ -1,0 +1,8 @@
+Welcome to the the-startup-responsive-interactieve-website wiki!
+
+
+1. Analyseren
+2. Ontwerpen
+3. Bouwen
+4. Testen
+5. Integreren
