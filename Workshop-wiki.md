@@ -8,7 +8,8 @@ Ik heb development lifecycle in fases onder elkaar schreven.
 * Testen 
 * Integreren
 
-<img width="790" alt="Scherm­afbeelding 2024-01-24 om 10 42 00" src="https://github.com/Akikosophia/the-startup-responsive-interactieve-website/assets/144008863/a3f169ba-083c-4331-9613-d8ffe874bb83">
+<img width="772" alt="Scherm­afbeelding 2024-01-24 om 10 42 00" src="https://github.com/Akikosophia/the-startup-responsive-interactieve-website/assets/144008863/9e9b59e4-1349-4d3a-8e28-a828a89e7ec5">
+
 
 In de kopjes plaats ik de informatie die bij de fases hoort.
 Onder schrijf ik de feedback en readme in.
