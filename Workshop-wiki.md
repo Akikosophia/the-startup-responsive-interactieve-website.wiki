@@ -20,4 +20,9 @@ Voor ons is het duidelijk omdat we dit op deze manier doen. Maar je kunt niet ma
 Dit is de schets die we hebben gemaakt
 ![MicrosoftTeams-image (13)](https://github.com/Akikosophia/the-startup-responsive-interactieve-website/assets/144008863/b7d954e9-1933-4f05-98c8-3445cfe92ba3)
 
+Wat kan er de volgende keer beter?
+Er zijn meerdere suggesties die we hebben gekregen op de schets.
+
+We kunnen of per commit werken en we kunnen verder ook een logboek bijhouden met wat we elke dag hebben gedaan. En dan development lifecycle apart houden.
+
 
