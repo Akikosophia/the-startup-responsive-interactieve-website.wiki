@@ -16,3 +16,8 @@ Onder schrijf ik de feedback en readme in.
 We hebben besproken met ons team: Abeer, Hadil, Lisa. Wat we hier van vinden.
 
 Voor ons is het duidelijk omdat we dit op deze manier doen. Maar je kunt niet makkelijk laten zien hoe je intertatief werkt. Je kunt ook niet zien wanneer je wat hebt gedaan. 
+
+Dit is de schets die we hebben gemaakt
+![MicrosoftTeams-image (13)](https://github.com/Akikosophia/the-startup-responsive-interactieve-website/assets/144008863/b7d954e9-1933-4f05-98c8-3445cfe92ba3)
+
+
