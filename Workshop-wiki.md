@@ -1,0 +1,18 @@
+Hoe ik nu mijn proces laat zien
+
+Ik heb development lifecycle in fases onder elkaar schreven.
+
+* Analyseren
+* ontwerpen
+* Bouwen
+* Testen 
+* Integreren
+
+<img width="790" alt="Scherm­afbeelding 2024-01-24 om 10 42 00" src="https://github.com/Akikosophia/the-startup-responsive-interactieve-website/assets/144008863/a3f169ba-083c-4331-9613-d8ffe874bb83">
+
+In de kopjes plaats ik de informatie die bij de fases hoort.
+Onder schrijf ik de feedback en readme in.
+
+We hebben besproken met ons team: Abeer, Hadil, Lisa. Wat we hier van vinden.
+
+Voor ons is het duidelijk omdat we dit op deze manier doen. Maar je kunt niet makkelijk laten zien hoe je intertatief werkt. Je kunt ook niet zien wanneer je wat hebt gedaan. 
